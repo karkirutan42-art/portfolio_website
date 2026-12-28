@@ -164,3 +164,11 @@ th { color: var(--text); background: rgba(166, 106, 255, .12); }
 .project-image { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 8px; margin-bottom: 16px; }
 @media (max-width: 540px) { .project-grid { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .profile-orbit { animation: none; } .btn { transition: none; } }
+
+.validation-image {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
